@@ -31,14 +31,14 @@ Imagine Amazon was built as one Spring Boot application.
 ┌────────────────────────────────────────────┐
 │          Amazon Application                │
 │                                            │
-│  User Module                              │
-│  Product Module                           │
-│  Order Module                             │
-│  Payment Module                           │
-│  Notification Module                      │
-│  Delivery Module                          │
+│  User Module                               │
+│  Product Module                            │
+│  Order Module                              │
+│  Payment Module                            │
+│  Notification Module                       │
+│  Delivery Module                           │
 │                                            │
-│      Single Spring Boot Jar               │
+│      Single Spring Boot Jar                │
 └────────────────────────────────────────────┘
 
 Single Database
@@ -46,11 +46,11 @@ Single Database
 ┌────────────────────┐
 │   AmazonDB         │
 │                    │
-│ users             │
-│ products          │
-│ orders            │
-│ payments          │
-│ notifications     │
+│ users              │
+│ products           │
+│ orders             │
+│ payments           │
+│ notifications      │
 └────────────────────┘
 
 Everything lives together.
@@ -324,11 +324,11 @@ Payment receiving huge traffic.
 Scale only payment.
 
 ┌─────────────┐
-│ Payment #1 │
+│ Payment #1  │
 ├─────────────┤
-│ Payment #2 │
+│ Payment #2  │
 ├─────────────┤
-│ Payment #3 │
+│ Payment #3  │
 └─────────────┘
 
 User service remains single instance.
